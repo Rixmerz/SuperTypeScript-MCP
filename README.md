@@ -1,4 +1,4 @@
-# AIDE MCP Server 🚀
+# AIDE the SuperTypeScript-MCP Server 🚀
 
 **A**dvanced **I**ntelligent **D**evelopment **E**nvironment - A powerful MCP (Model Context Protocol) server designed to supercharge TypeScript development with intelligent error analysis, batch editing, and automated fixes.
 
